@@ -1,0 +1,19 @@
+Brown Institute for Media Innovation: Documentation Wiki
+=====================================
+
+[The Brown Institute for Media Innovation](http://brown.columbia.edu) is a joint institute of Columbia Journalism School and Stanford Engineering that funds emerging projects at the intersection of journalism, storytelling, and technology.
+
+This wiki is for staff and members of the Brown Institute community to coordinate on projects and share documentation of process. For more information about this wiki, please see the [[meta]] section.
+
+_________
+
+*Brown Institute*
+* [[All-Hands]]
+* [[Meta]]
+
+*Columbia*
+* Processes
+ * [[travel|columbia-travel]
+
+* Stanford
+
