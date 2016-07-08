@@ -13,9 +13,9 @@ _________
 * [[Meta]]
 * [[Staff]]
 
-**Columbia**
+**[[Columbia]]**
 * Processes
  * [[travel|columbia-travel]]
 
-**Stanford**
+**[[Stanford]]**
 
