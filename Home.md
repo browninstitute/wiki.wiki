@@ -7,13 +7,14 @@ This wiki is for staff and members of the Brown Institute community to coordinat
 
 _________
 
-*Brown Institute*
+**Brown Institute**
 * [[All-Hands]]
 * [[Meta]]
+* [[Staff]]
 
-*Columbia*
+**Columbia**
 * Processes
  * [[travel|columbia-travel]
 
-* Stanford
+**Stanford**
 
