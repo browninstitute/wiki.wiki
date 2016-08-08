@@ -12,6 +12,7 @@ It is home to both The Brown Institute and the [Tow Center for Digital Journalis
 * Director: Mark Hansen
 * Deputy Directory: Michael Krisch
 * Chief Technology Innovation Officer: David Riordan
+* Creative Technologist: Rosalie Yu
 
 # Events
 It's a great place to host events. We do so often.
