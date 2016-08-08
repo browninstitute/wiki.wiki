@@ -17,11 +17,11 @@ _________
  * [[Transparency]]
 * [[Meta]]
 
-**[[Columbia]]**
- * Processes
-   * [[travel|columbia-travel]]
- * [Staff](https://github.com/browninstitute/wiki/wiki/Columbia#staff)
- * [Events](https://github.com/browninstitute/wiki/wiki/Columbia#events)
+  **[[Columbia]]**
+   * Processes
+     * [[travel|columbia-travel]]
+   * [Staff](https://github.com/browninstitute/wiki/wiki/Columbia#staff)
+   * [Events](https://github.com/browninstitute/wiki/wiki/Columbia#events)
 
 [Stanford](https://engineering.stanford.edu/)
 * [[Staff]]
