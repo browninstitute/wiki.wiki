@@ -11,6 +11,7 @@ _________
 
 **Brown Institute**
 * [[All-Hands]]
+* [[Processes]]
  * [[Stanford Open House: September 2016|open-house-2016]]
 * [[Basecamp]]
 * [[Transparency]]
