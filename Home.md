@@ -5,7 +5,7 @@ Brown Institute for Media Innovation: Documentation Wiki
 
 This wiki is for staff and members of the Brown Institute community to coordinate on projects and share documentation of process. For more information about this wiki, please see the [[meta]] section.
 
-<img src="http://brown.columbia.edu/logo" alt="Brown Institute Logo" style="max-width: 200px;"/>
+<img src="http://brown.columbia.edu/logo" alt="Brown Institute Logo" width="250px" height="auto">
 
 _________
 
