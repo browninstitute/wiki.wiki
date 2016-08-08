@@ -11,6 +11,10 @@ _________
 **Brown Institute**
 * [[All-Hands]]
  * [[Stanford Open House: September 2016|open-house-2016]]
+* [[Basecamp]]
+* [[Transparency]]
+* [[Magic Grant]]
+ * [[Columbia|Stanford|Bicoastal ]]
 * [[Meta]]
 * [[Staff]]
 
