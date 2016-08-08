@@ -20,7 +20,7 @@ _________
 **[[Columbia]]**
  * Processes
    * [[travel|columbia-travel]]
- * [[Staff]]
+ * [Staff](https://github.com/browninstitute/wiki/wiki/Columbia#staff)
 
 **[[Stanford]]**
 * [[Staff]]
