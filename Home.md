@@ -11,8 +11,6 @@ _________
 
 **Brown Institute**
 * [[Grantees]]
-  * Processes
-   * [[travel|columbia-travel]]
   * [[All-Hands]]
    * [[Stanford Open House: September 2016|open-house-2016]]
  * [[Basecamp]]
@@ -21,6 +19,8 @@ _________
 * [[Staff]]
 
 **[[Columbia]]**
+ * Processes
+  * [[travel|columbia-travel]]
 * [[Staff]]
 
 **[[Stanford]]**
