@@ -20,7 +20,7 @@ _________
 **[[Columbia]]**
  * Processes
    * [[travel|columbia-travel]]
- * [[#Staff]]
+ * [[Staff]]
 
 **[[Stanford]]**
 * [[Staff]]
