@@ -21,6 +21,7 @@ _________
  * Processes
    * [[travel|columbia-travel]]
  * [Staff](https://github.com/browninstitute/wiki/wiki/Columbia#staff)
+ * [Events](https://github.com/browninstitute/wiki/wiki/Columbia#events)
 
 **[[Stanford]]**
 * [[Staff]]
