@@ -23,6 +23,6 @@ _________
  * [Staff](https://github.com/browninstitute/wiki/wiki/Columbia#staff)
  * [Events](https://github.com/browninstitute/wiki/wiki/Columbia#events)
 
-**[[Stanford]]**
+[Stanford](https://engineering.stanford.edu/)
 * [[Staff]]
 
