@@ -9,7 +9,7 @@ This wiki is for staff and members of the Brown Institute community to coordinat
 
 _________
 
-[Brown Institute](http://brown.columbia.edu/)
+[[Brown Institute]](http://brown.columbia.edu/)
 * [[Grantees]]
   * [[All-Hands]]
     * [[Stanford Open House: September 2016|open-house-2016]]
