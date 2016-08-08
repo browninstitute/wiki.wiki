@@ -16,7 +16,6 @@ _________
  * [[Basecamp]]
  * [[Transparency]]
 * [[Meta]]
-* [[Staff]]
 
 **[[Columbia]]**
  * Processes
