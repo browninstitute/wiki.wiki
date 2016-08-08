@@ -14,13 +14,15 @@ _________
 * [[Basecamp]]
 * [[Transparency]]
 * [[Magic Grant]]
- * [[Columbia|Stanford|Bicoastal ]]
+ * [[Columbia|Stanford|Bicoastal]]
 * [[Meta]]
 * [[Staff]]
 
 **[[Columbia]]**
 * Processes
  * [[travel|columbia-travel]]
+* [[Staff]]
 
 **[[Stanford]]**
+* [[Staff]]
 
