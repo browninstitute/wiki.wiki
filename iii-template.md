@@ -14,7 +14,7 @@
 
 #### Examples
 
-# Here's What You Can Do (
+# Here's What You Can Do
 < Examples beyond individual breakdown categories - decomposing what you can do>
 ## In a month or two
 
@@ -25,3 +25,14 @@
 # Introductory Tutorials
 
 # Where You Can Go Next
+## Alternatives
+
+## Communities
+< discussion forums | meetups>
+
+## Advanced Tutorials
+
+## Supporting Skills
+
+# Local Experts
+< People within Tow / Brown / General Friends Of Ours who would be willing to help a student with a question >
