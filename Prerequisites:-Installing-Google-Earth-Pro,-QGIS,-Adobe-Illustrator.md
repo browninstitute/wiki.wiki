@@ -34,5 +34,5 @@ This tutorial will walk you through the installation of the following pieces of 
 1. Go to http://www.adobe.com/products/illustrator.html and click on _Free Trial_
 ![AI_1](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/mapping_workshop/Mapping_illustraor.png)
 
-2. Locate and open the Illustrator_Installer.dmg file, follow a few simple steps to install both Illustrator and the Creative Cloud desktop app.
-![AI_2](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/mapping_workshop/Mapping_download.png)
+2. Locate and open the Illustrator_Installer.dmg file, follow the steps to install both Illustrator and the Creative Cloud desktop app.
+![AI_2](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/mapping_workshop/Mapping_illustraor_download.png)
