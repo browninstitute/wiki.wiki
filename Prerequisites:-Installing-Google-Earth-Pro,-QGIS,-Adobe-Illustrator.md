@@ -26,5 +26,5 @@ This tutorial will walk you through the installation of the following pieces of 
 ![QGIS_2](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/mapping_workshop/install_Page_09.png)
 2. Install the package
 ![QGIS_3](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/mapping_workshop/install_Page_10.png)
-![QGIS_4](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/mapping_workshop/install_Page_11.png)
-![QGIS_5](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/mapping_workshop/install_Page_12.png)
+![QGIS_4](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/mapping_workshop/install_Page_12.png)
+![QGIS_5](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/mapping_workshop/install_Page_11.png)
