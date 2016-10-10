@@ -1,4 +1,4 @@
-Brown Institute Transparency Workshop with Harry Enten & Neil Paine of 538 (9/24/16)
+Brown Institute Transparency Workshop with Derek Watkins, New York Times (10/15/16)
 --------------------
 
 To participate in the workshop, you'll have to install some software on your computer _prior to the workshop_. It'll probably take about a half hour to get everything set up.
@@ -21,5 +21,10 @@ This tutorial will walk you through the installation of the following pieces of 
 ![Google Earth Pro 3_2](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/mapping_workshop/install_Page_05.png)
 
 # Part 1 Installing QGIS
-1. Go to http://www.qgis.org/en/site/forusers/download.html
+1. Go to http://www.qgis.org/en/site/forusers/download.html and download QGIS for your platform.
 ![QGIS_1](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/mapping_workshop/install_Page_08.png)
+![QGIS_2](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/mapping_workshop/install_Page_09.png)
+2. Open the package
+![QGIS_3](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/mapping_workshop/install_Page_10.png)
+![QGIS_4](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/mapping_workshop/install_Page_11.png)
+![QGIS_5](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/mapping_workshop/install_Page_12.png)
