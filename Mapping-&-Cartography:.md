@@ -1,5 +1,5 @@
 # Seminar: 
-### Friday, October 14 at 5pm with Al Shaw from ProPublica and Michal Migurski from Mapzen
+### Friday, October 14 at 5pm with Al Shaw, ProPublica & Michal Migurski, Mapzen
 
 The world has always been a connected system, and it's only becoming more so. As a form of journalism, maps contextualize the world by visually linking events to each other and to their geographic surroundings. Join the Brown Institute as we welcome Al Shaw, developer at ProPublica to talk about mapping in the context of journalism.
 
