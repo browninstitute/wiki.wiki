@@ -17,14 +17,14 @@ This tutorial will walk you through the installation of the following pieces of 
 1. Go to https://www.google.com/earth/download/gep/agree.html
 2. Click _Agree and Download_
 ![Google Earth Pro 1](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/mapping_workshop/install_Page_02.png)
-3. Open the package![Google Earth Pro 3_1](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/mapping_workshop/install_Page_04.png)
+3. Install the package![Google Earth Pro 3_1](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/mapping_workshop/install_Page_04.png)
 ![Google Earth Pro 3_2](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/mapping_workshop/install_Page_05.png)
 
 # Part 1 Installing QGIS
 1. Go to http://www.qgis.org/en/site/forusers/download.html and download QGIS for your platform.
 ![QGIS_1](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/mapping_workshop/install_Page_08.png)
 ![QGIS_2](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/mapping_workshop/install_Page_09.png)
-2. Open the package
+2. Install the package
 ![QGIS_3](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/mapping_workshop/install_Page_10.png)
 ![QGIS_4](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/mapping_workshop/install_Page_11.png)
 ![QGIS_5](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/mapping_workshop/install_Page_12.png)
