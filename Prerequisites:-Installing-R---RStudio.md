@@ -1,5 +1,3 @@
-Prerequisites: Installing R + RStudio
-========================
 Brown Institute Transparency Workshop with Harry Enten & Neil Paine of 538 (9/24/16)
 --------------------
 
