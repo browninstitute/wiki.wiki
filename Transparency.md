@@ -12,6 +12,6 @@ Students attending three of the seminar-workshops over the course of the year wi
 ### **[[Mapping:]]**
   * Seminar: Friday, October 14 at 5pm with Al Shaw
   * Workshop: Saturday, October 15 from 10am-5pm with Derek Watkins, New York Times
-  * [[Prerequisites: Installing Google Earth Pro, QGIS, Adobe Illustrator]]
+  * [[Prerequisites: Installing Google Earth Pro, QGIS, Adobe Illustrator]](https://github.com/browninstitute/wiki/wiki/Transparency-Mapping-Prerequisites-2016)
 
 
