@@ -15,7 +15,7 @@ This tutorial will walk you through the installation of the following pieces of 
    
 # Part 1 Installing Google Earth Pro
 1. Go to https://www.google.com/earth/download/gep/agree.html
-2. Click _Agree and Download_
+2. Click on _Agree and Download_
 ![Google Earth Pro 1](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/mapping_workshop/install_Page_02.png)
 3. Locate the GoogleEarthProMac-Intel.dmg file and install the package
 ![Google Earth Pro 3_1](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/mapping_workshop/install_Page_04_1.png)
@@ -35,5 +35,5 @@ This tutorial will walk you through the installation of the following pieces of 
 1. Go to http://www.adobe.com/products/illustrator.html and click on _Free Trial_
 ![AI_1](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/mapping_workshop/Mapping_illustraor.png)
 
-2. Locate and open the Illustrator_Installer.dmg file, follow the steps to install both Illustrator and the Creative Cloud desktop app.
+2. Locate and open the Illustrator_Installer.dmg file, follow the steps to install both Illustrator.
 ![AI_2](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/mapping_workshop/Mapping_illustraor_download.png)
