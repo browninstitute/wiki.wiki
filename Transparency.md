@@ -7,7 +7,7 @@ Students attending three of the seminar-workshops over the course of the year wi
 ###  **[[Polling:]]**
   * Workshop: September 24 from 10am-5pm with Harry Enten & Neil Paine, FiveThirtyEight 
   * Panel: October 5, co-organized and hosted by Thomson Reuters
-  * [[Prerequisites: Installing R + RStudio]] 
+  * [[Prerequisites: Installing R and RStudio]] 
 
 ### **[[Mapping:]]**
   * Seminar: Friday, October 14 at 5pm with Al Shaw
