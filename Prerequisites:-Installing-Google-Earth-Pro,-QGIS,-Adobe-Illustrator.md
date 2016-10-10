@@ -17,7 +17,8 @@ This tutorial will walk you through the installation of the following pieces of 
 1. Go to https://www.google.com/earth/download/gep/agree.html
 2. Click _Agree and Download_
 ![Google Earth Pro 1](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/mapping_workshop/install_Page_02.png)
-3. Locate the .dmg file and install the package![Google Earth Pro 3_1](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/mapping_workshop/install_Page_04_1.png)
+3. Locate the .dmg file and install the package
+![Google Earth Pro 3_1](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/mapping_workshop/install_Page_04_1.png)
 ![Google Earth Pro 3_2](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/mapping_workshop/install_Page_05_1.png)
 
 # Part 2 Installing QGIS
@@ -25,9 +26,9 @@ This tutorial will walk you through the installation of the following pieces of 
 ![QGIS_1](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/mapping_workshop/install_Page_08.png)
 ![QGIS_2](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/mapping_workshop/install_Page_09.png)
 2. Locate the .dmg file and install the package
-![QGIS_3](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/mapping_workshop/install_Page_10.png)
+![QGIS_3](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/mapping_workshop/install_Page_10_1.png)
 ![QGIS_4](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/mapping_workshop/install_Page_12.png)
-![QGIS_5](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/mapping_workshop/install_Page_11.png)
+![QGIS_5](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/mapping_workshop/install_Page_11_1.png)
 
 
 # Part 3 Installing Adobe Illustrator
