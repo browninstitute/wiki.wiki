@@ -10,7 +10,7 @@ Students attending three of the seminar-workshops over the course of the year wi
   * [[Transparency Polling Prerequisites 2016]] 
 
 ### **[[Mapping & Cartography:]]**
-  * Seminar: Friday, October 14 at 5pm with Al Shaw
+  * Seminar: Friday, October 14 at 5pm with Al Shaw, ProPublica & Michal Migurski, Mapzen
   * Workshop: Saturday, October 15 from 10am-5pm with Derek Watkins, New York Times
   * [[Transparency Mapping Prerequisites 2016]]
 
