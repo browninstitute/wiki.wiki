@@ -1,10 +1,11 @@
 # Seminar: 
-### Friday, October 14 at 5pm
+### Friday, October 14 at 5pm with Al Shaw from ProPublica and Michal Migurski from Mapzen
 
 The world has always been a connected system, and it's only becoming more so. As a form of journalism, maps contextualize the world by visually linking events to each other and to their geographic surroundings. Join the Brown Institute as we welcome Al Shaw, developer at ProPublica to talk about mapping in the context of journalism.
 
 Al Shaw is a developer at ProPublica's News Applications desk. He has published numerous visualizations and analyses on disaster mapping. His​ ​latest interactive story "Hell and High Water" includes a map with seven animated simulations depicting a large hurricane hitting the Houston-Galveston region.​ ​He's also released open source tools to make it easier for newsrooms to produce maps​ ​quickly. From 2008 to November 2010, Al was Designer/Developer at Talking Points Memo, where he redesigned the homepage and news blogs, designed and built the TPM PollTracker and, most recently, worked on a real-time midterm election results app.He attended the University of Chicago, where he studied modern Middle Eastern language and culture.
 
+Michal Migurski is currently the Vice President of Product for Mapzen, an open and accessible mapping platform. Migurski is also the CTO for Code for America, a Bay Area non-profit organization helping make government digital services "beautiful, simple, and easy to use." Previously, Migurski spent nine years as a partner and technology director at the celebrated San Francisco design studio Stamen. At Stamen, he oversaw inventive and powerful mapping and data visualization projects, focusing on ways to encourage the public to participate in collecting and representing data. Migurski holds a degree in Cognitive Science from UC Berkeley.
 
 # Workshop: 
 ### Saturday, October 15 from 10am-5pm with Derek Watkins, New York Times
