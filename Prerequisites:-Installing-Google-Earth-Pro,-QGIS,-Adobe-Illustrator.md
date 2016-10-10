@@ -9,7 +9,7 @@ If you have any issues with this, don't hesitate to contact [David Riordan](mail
 
 # Overview
 This tutorial will walk you through the installation of the following pieces of software:
-* [Google Earth Pro](https://www.r-project.org/)
+* [Google Earth Pro](https://www.google.com/earth/download/gep/agree.html)
 * [QGIS](http://www.qgis.org/en/site/) 
 * [Adobe Illustrator](http://www.adobe.com/products/illustrator.html)
    
