@@ -17,8 +17,8 @@ This tutorial will walk you through the installation of the following pieces of 
 1. Go to https://www.google.com/earth/download/gep/agree.html
 2. Click _Agree and Download_
 ![Google Earth Pro 1](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/mapping_workshop/install_Page_02.png)
-3. Open the package
-![Google Earth Pro 3_1](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/mapping_workshop/install_Page_04.png)![Google Earth Pro 3_2](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/mapping_workshop/install_Page_05.png)
+3. Open the package![Google Earth Pro 3_1](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/mapping_workshop/install_Page_04.png)
+
 
 Now that R is installed, you need to download and install RStudio.
 
