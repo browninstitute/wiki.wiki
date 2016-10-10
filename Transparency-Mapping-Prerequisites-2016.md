@@ -9,9 +9,9 @@ If you have any issues with this, don't hesitate to contact [David Riordan](mail
 
 # Overview
 This tutorial will walk you through the installation of the following pieces of software:
-* [Google Earth Pro](https://www.google.com/earth/download/gep/agree.html)
+* [Google Earth Pro](https://www.google.com/earth/download/gep/agree.html) - Google Earth Pro is a free application but requires registration. After installation, please open the registration tab and enter your email in the Email Address tab, and the following license key (GEPFREE)
 * [QGIS](http://www.qgis.org/en/site/) 
-* [Adobe Illustrator](http://www.adobe.com/products/illustrator.html)
+* [Adobe Illustrator](http://www.adobe.com/products/illustrator.html) - Adobe Illustrator is a paid application, although a free 1-month trial is available through Adobe. Typically, we focus our teaching around open-source tools. Unfortunately, open-source competitors fall short in a lot of the exercises we will take you through on Saturday. Prior to the workshop, please sign-up for the 1-month trial. If you have already completed a 1-month trial with the Adobe Suite, please come see Michael Krisch 9am-12pm Tuesday-Thursday for assistance.
    
 # Part 1 Installing Google Earth Pro
 1. Go to https://www.google.com/earth/download/gep/agree.html
