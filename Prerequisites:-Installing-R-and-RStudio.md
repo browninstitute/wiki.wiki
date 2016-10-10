@@ -1,17 +1,26 @@
-Brown Institute Transparency Workshop with Derek Watkins, New York Times (10/15/16)
+Prerequisites: Installing R + RStudio
+========================
+Brown Institute Transparency Workshop with Harry Enten & Neil Paine of 538 (9/24/16)
 --------------------
 
-To participate in the workshop, you'll have to install some software on your computer _prior to the workshop_.
+To participate in the workshop, you'll have to install some software on your computer _prior to the workshop_. It'll probably take about a half hour to get everything set up.
 
-These instructions cover installation for Mac OS and Windows.
+These instructions cover installation for Mac OS and Windows. If you're a Linux user, you have my admiration and esteem and can probably figure this out for yourself (be sure to install the plugins).
 
 If you have any issues with this, don't hesitate to contact [David Riordan](mailto:david.riordan@columbia.edu), [Rosalie Yu](mailto:hy2514@columbia.edu), or [Michael Krisch](mkrisch@columbia.edu) for assistance.
 
 # Overview
 This tutorial will walk you through the installation of the following pieces of software:
-* [Google Earth Pro](https://www.r-project.org/)
-* [QGIS](https://www.rstudio.com) - a powerful user interface that makes it easier to work with the R Programming Language
-* [Adobe Illustrator] (http://www.adobe.com/products/illustrator.html)
+* [The R Programming Language](https://www.r-project.org/)
+* [RStudio](https://www.rstudio.com) - a powerful user interface that makes it easier to work with the R Programming Language
+* The following plugins for R
+    * [Tidyverse](https://cran.r-project.org/package=tidyverse) - a [whole suite of tools for R](http://multithreaded.stitchfix.com/blog/2015/03/17/grammar-of-data-science/) that do everything from give graphics a grammar (seriously), all the way to giving you tools to simplify data scraping.
+    * [Clipr](https://github.com/mdlincoln/clipr) - for working with the clipboard
+    * [Plotly](https://plot.ly/r/) - for working with the charting service Plotly
+
+This will take place over 2 steps:
+1. Installing R + RStudio, which is slightly different in OSX than Windows
+2. Installing the plugins, which we will use RStudio for, making installation nearly identical
 
 # Part 1 Installing R + RStudio
 ## For Apple Macintosh OS X
