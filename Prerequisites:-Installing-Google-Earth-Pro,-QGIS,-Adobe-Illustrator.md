@@ -27,8 +27,8 @@ This tutorial will walk you through the installation of the following pieces of 
 ![QGIS_2](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/mapping_workshop/install_Page_09.png)
 2. Locate the .dmg file and install the package
 ![QGIS_3](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/mapping_workshop/install_Page_10_1.png)
-![QGIS_4](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/mapping_workshop/install_Page_12.png)
-![QGIS_5](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/mapping_workshop/install_Page_11_1.png)
+![QGIS_4](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/mapping_workshop/install_Page_12_1.png)
+![QGIS_5](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/mapping_workshop/install_Page_11.png)
 
 
 # Part 3 Installing Adobe Illustrator
