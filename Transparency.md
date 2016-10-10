@@ -7,9 +7,9 @@ Students attending three of the seminar-workshops over the course of the year wi
 ###  **[[Polling:]]**
   * Workshop: September 24 from 10am-5pm with Harry Enten & Neil Paine, FiveThirtyEight 
   * Panel: October 5, co-organized and hosted by Thomson Reuters
-  * [[Prerequisites: Installing R and RStudio]] 
+  * [[Transparency Polling Prerequisites 2016]] 
 
-### **[[Mapping:]]**
+### **[[Mapping & Cartography:]]**
   * Seminar: Friday, October 14 at 5pm with Al Shaw
   * Workshop: Saturday, October 15 from 10am-5pm with Derek Watkins, New York Times
   * [[Transparency Mapping Prerequisites 2016]]
