@@ -12,7 +12,7 @@ _________
   * Panel: October 5, co-organized and hosted by Thomson Reuters
   * [[Prerequisites]] 
 
-* Mapping
+* **[[Mapping:]]**
   * Seminar: Friday, October 14 at 5pm with Al Shaw
   * Workshop: Saturday, October 15 from 10am-5pm with Derek Watkins, New York Times
   * [[Prerequisites]]
