@@ -13,7 +13,7 @@ This tutorial will walk you through the installation of the following pieces of 
 * [QGIS](http://www.qgis.org/en/site/) 
 * [Adobe Illustrator](http://www.adobe.com/products/illustrator.html)
    
-# Part 1 Installing Google Earth
+# Part 1 Installing Google Earth Pro
 1. Go to https://www.google.com/earth/download/gep/agree.html
 2. Click _Agree and Download_
 ![Google Earth Pro 1](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/mapping_workshop/install_Page_02.png)
