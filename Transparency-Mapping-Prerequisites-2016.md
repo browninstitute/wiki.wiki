@@ -48,7 +48,7 @@ This tutorial will walk you through the installation of the following pieces of 
 
 <img src="https://brown-institute-assets.s3.amazonaws.com/Images/transparency/mapping_workshop/Mapping_illustraor1.png" width="400px" height="auto"><br>
 4. Sign in with your Adobe ID. Click Sign Up to create an Adobe ID, if you do not have an existing one. 
-(_Please sign-up for the 1-month trial. If you have already completed a 1-month trial with the Adobe Suite, please come see Michael Krisch 9am-12pm Tuesday-Thursday for assistance._)
+(_Please sign-up for the 1-week trial. If you have already completed a 1-week trial with the Adobe Suite, please come see Michael Krisch 9am-12pm Tuesday-Thursday for assistance._)
 </br>
 <br>
 <img src="https://brown-institute-assets.s3.amazonaws.com/Images/transparency/mapping_workshop/Mapping_illustraor2.png" width="400px" height="auto">
