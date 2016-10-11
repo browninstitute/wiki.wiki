@@ -34,6 +34,12 @@ This tutorial will walk you through the installation of the following pieces of 
 ![QGIS_5](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/mapping_workshop/install_Page_11.png)
 5. Double-click or right click on _1 GDAL Complete.pkg_ to open and install the package. 
 ![QGIS_4](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/mapping_workshop/install_Page_12_1.png)
+6. Click OK when prompted.
+![QGIS_5](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/mapping_workshop/install_Page_13.png)
+7. Follow the steps to install the software.
+![QGIS_6](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/mapping_workshop/install_Page_14.png)
+
+
 
 
 
