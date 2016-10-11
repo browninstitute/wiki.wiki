@@ -18,9 +18,9 @@ This tutorial will walk you through the installation of the following pieces of 
 1. Go to https://www.google.com/earth/download/gep/agree.html
 2. Click _Agree and Download_ circled in red to begin the download
 ![Google Earth Pro 1](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/mapping_workshop/install_Page_02.png)
-3. Locate the GoogleEarthProMac-Intel.dmg file and install the package
+3. Locate and open the GoogleEarthProMac-Intel.dmg file, double-click to open the installer.  
 ![Google Earth Pro 3_1](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/mapping_workshop/install_Page_04_1.png)
-4. Double-click or right click to open the package. 
+4. Follow the steps to install the software.
 ![Google Earth Pro 3_2](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/mapping_workshop/install_Page_05_1.png)
 
 ## Part 2 Installing QGIS: Mac
