@@ -8,7 +8,7 @@ Students attending three of the seminar-workshops over the course of the year wi
   * Workshop: September 24 from 10am-5pm with Harry Enten & Neil Paine, FiveThirtyEight 
   * Panel: October 5, co-organized and hosted by Thomson Reuters
   * [[Transparency Polling Prerequisites 2016]] 
-  * PDF of [Enten's lessons in R](http://compute-cuj.org/explain.pdf)
+  * PDF of [Enten's lessons in R](http://compute-cuj.org/extra.pdf)
 
 ### **[[Mapping & Cartography:]]**
   * Seminar: Friday, October 14 at 5pm with Al Shaw, ProPublica & Michal Migurski, Mapzen
