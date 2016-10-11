@@ -20,16 +20,21 @@ This tutorial will walk you through the installation of the following pieces of 
 ![Google Earth Pro 1](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/mapping_workshop/install_Page_02.png)
 3. Locate the GoogleEarthProMac-Intel.dmg file and install the package
 ![Google Earth Pro 3_1](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/mapping_workshop/install_Page_04_1.png)
+4. Double-click or right click to open the package. 
 ![Google Earth Pro 3_2](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/mapping_workshop/install_Page_05_1.png)
 
 ## Part 2 Installing QGIS: Mac
 1. Go to http://www.qgis.org/en/site/forusers/download.html and download QGIS for your platform.
 ![QGIS_1](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/mapping_workshop/install_Page_08.png)
+2. On the next window click the link circled in red to begin the download.
 ![QGIS_2](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/mapping_workshop/install_Page_09.png)
-2. Locate the QGIS-2.16.3-1.dmg file and install the package
+3. Locate the QGIS-2.16.3-1.dmg file and install the package
 ![QGIS_3](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/mapping_workshop/install_Page_10_1.png)
-![QGIS_4](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/mapping_workshop/install_Page_12_1.png)
+4.
 ![QGIS_5](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/mapping_workshop/install_Page_11.png)
+5. Double-click or right click on _1 GDAL Complete.pkg_ to open the package. 
+![QGIS_4](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/mapping_workshop/install_Page_12_1.png)
+
 
 
 ## Part 3 Installing Adobe Illustrator: Mac
